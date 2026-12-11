@@ -43,15 +43,15 @@
   "body": "> [!NOTE]\r\n> This release is backporting bug fixes. It does **not** include all pending features/changes on canary.\r\n\r\n### Core Changes\r\n\r\n- [16.5] docs: backport docs changes from canary (#102758)\r\n- [lts-active] Backport Go route diagnostics and proxy packaging fixes (#102831)\r\n- [lts-active] Backport docs fixes since v16.5.0 (#102833)\r\n- [lts-active] Fix node-file-trace dependency install on Ubuntu 26.04 (#102915)\r\n- [lts-active] Fix Go module verification for the bundled Next.js SDK (#102836)\r\n\r\n### Credits\r\n\r\nHuge thanks to @icyJoseph, @timneutkens, and @jamiboym for helping!",
   "reactions": {
     "url": "https://api.github.com/repos/vercel/next.js/releases/476762254/reactions",
-    "total_count": 1,
-    "+1": 0,
+    "total_count": 6,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 3,
     "confused": 0,
     "heart": 0,
-    "rocket": 0,
-    "eyes": 0
+    "rocket": 1,
+    "eyes": 1
   },
   "mentions_count": 3
 }
