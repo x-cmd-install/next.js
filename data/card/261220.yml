@@ -1,0 +1,280 @@
+about:
+  description: "The React Framework"
+  license: MIT
+  homepage: https://nextjs.org
+  head: b1679ee
+  archived: false
+  latestVersion: "v16.6.0-canary.27"
+  latestRelease: "v16.5.3"
+  latestPrerelease: "v16.6.0-canary.27"
+  collectedAt: 2026-12-20T04:48:20Z
+timeline:
+  created: 2016-10-05
+  lastCommit: 2026-12-20
+  lastVersion: 2026-12-19
+  lastRelease: 2026-12-17
+  lastPrerelease: 2026-12-19
+popularity:
+  star: 144072
+  watcher: 1617
+  fork: 32191
+  release: 4007
+  contributor: 3946
+  pullRequest: 43697
+  issue: 25938
+language:
+  JavaScript: 41205617
+  TypeScript: 32054339
+  Rust: 15310150
+  MDX: 659442
+  CSS: 600036
+  Go: 246857
+  Shell: 63283
+  Dockerfile: 17406
+  Python: 11530
+  SCSS: 8493
+  C++: 3172
+  HTML: 2594
+  Batchfile: 579
+  WebAssembly: 497
+  Assembly: 375
+  Sass: 322
+  GLSL: 266
+  Less: 108
+  Pug: 49
+  C: 32
+  Pawn: 26
+totalBytes: 90185173
+recent:
+  last30d:
+    since: 2026-11-20
+    release: 55
+    mergedPR: 500
+    openPR: 449
+    closedIssue: 71
+    openIssue: 74
+    commit: 764
+  last60d:
+    since: 2026-10-21
+    release: 95
+    mergedPR: 1041
+    openPR: 900
+    closedIssue: 146
+    openIssue: 156
+    commit: 1678
+  last90d:
+    since: 2026-09-21
+    release: 100
+    mergedPR: 1626
+    openPR: 1164
+    closedIssue: 280
+    openIssue: 261
+    commit: 2468
+  last180d:
+    since: 2026-06-23
+    release: 100
+    mergedPR: 2956
+    openPR: 1812
+    closedIssue: 755
+    openIssue: 404
+    commit: 4140
+  last360d:
+    since: 2025-12-25
+    release: 100
+    mergedPR: 5178
+    openPR: 2386
+    closedIssue: 1354
+    openIssue: 524
+    commit: 6937
+  last720d:
+    since: 2024-12-30
+    release: 100
+    mergedPR: 10360
+    openPR: 2907
+    closedIssue: 3160
+    openIssue: 795
+    commit: 11024
+total:
+  release: 4007
+  mergedPR: 30470
+  openPR: 3148
+  closedIssue: 24794
+  openIssue: 1144
+  commit: 37533
+---
+path: /home/runner/.x-repo/github.com/vercel/next.js
+collectedAt: 2026-12-20T04:52:07Z
+loc:
+  TypeScript:
+    code: 668426
+    comments: 74583
+    blanks: 79177
+    files: 7182
+  Rust:
+    code: 338444
+    comments: 17541
+    blanks: 35701
+    files: 1177
+  JavaScript:
+    code: 191403
+    comments: 15372
+    blanks: 19353
+    files: 11823
+  Tsx:
+    code: 184996
+    comments: 10251
+    blanks: 19146
+    files: 8686
+  Json:
+    code: 125619
+    comments: 0
+    blanks: 26
+    files: 1567
+  Yaml:
+    code: 62889
+    comments: 55
+    blanks: 9478
+    files: 48
+  Css:
+    code: 27087
+    comments: 5072
+    blanks: 3234
+    files: 799
+  Go:
+    code: 5815
+    comments: 1065
+    blanks: 470
+    files: 73
+  Sass:
+    code: 3701
+    comments: 104
+    blanks: 343
+    files: 217
+  Svg:
+    code: 3428
+    comments: 32
+    blanks: 4
+    files: 213
+  Jsx:
+    code: 3036
+    comments: 23
+    blanks: 386
+    files: 295
+  Toml:
+    code: 2762
+    comments: 179
+    blanks: 428
+    files: 78
+  Sh:
+    code: 1316
+    comments: 219
+    blanks: 202
+    files: 28
+  Dockerfile:
+    code: 506
+    comments: 224
+    blanks: 163
+    files: 11
+  Python:
+    code: 286
+    comments: 6
+    blanks: 48
+    files: 1
+  Xml:
+    code: 245
+    comments: 0
+    blanks: 0
+    files: 31
+  Html:
+    code: 150
+    comments: 1
+    blanks: 1
+    files: 15
+  Cpp:
+    code: 44
+    comments: 28
+    blanks: 14
+    files: 4
+  Bitbake:
+    code: 39
+    comments: 14
+    blanks: 13
+    files: 2
+  Graphql:
+    code: 29
+    comments: 0
+    blanks: 3
+    files: 4
+  Makefile:
+    code: 27
+    comments: 0
+    blanks: 8
+    files: 1
+  AssemblyGAS:
+    code: 16
+    comments: 0
+    blanks: 2
+    files: 2
+  WebAssembly:
+    code: 15
+    comments: 0
+    blanks: 0
+    files: 1
+  Glsl:
+    code: 13
+    comments: 0
+    blanks: 4
+    files: 3
+  Bash:
+    code: 12
+    comments: 4
+    blanks: 3
+    files: 1
+  Less:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 2
+  Batch:
+    code: 7
+    comments: 0
+    blanks: 1
+    files: 1
+  Pug:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  ReStructuredText:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Stylus:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  CHeader:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 41601
+    blanks: 11103
+    files: 574
+  Text:
+    code: 0
+    comments: 1733
+    blanks: 304
+    files: 321
+total:
+  code: 1623051
+  comments: 191157
+  blanks: 182602
+  files: 33165
+---
+
+---
