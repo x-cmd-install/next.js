@@ -24,6 +24,16 @@ x install next.js
 | Tsx | 184,996 | 10,251 | 19,146 | 8686 |
 | Json | 125,619 | 0 | 26 | 1567 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.1 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: githubv4.Query: Resource not accessible by integrati…
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/vercel/next.js>
@@ -32,27 +42,27 @@ x install next.js
 
 ## 发布
 
-- **最新版本**: `v16.6.0-canary.27` (2026-12-17)
+- **最新版本**: `v16.6.0-canary.28` (2026-12-17)
 - **最近提交**: 2026-12-20
 
 ## 流行度
 
-- **Star**: 144,072 · **Fork**: 32,191 · **开放 issue**: 25,938 · **贡献者**: 3,946
+- **Star**: 144,091 · **Fork**: 32,191 · **开放 issue**: 25,938 · **贡献者**: 3,945
 
 ## 累计统计
 
-- **发布数**: 4007 · **已合并 PR**: 30470 · **开放 PR**: 3148 · **已关闭 issue**: 24794 · **开放 issue**: 1144 · **提交数**: 37533
+- **发布数**: 4008 · **已合并 PR**: 30470 · **开放 PR**: 3153 · **已关闭 issue**: 24794 · **开放 issue**: 1144 · **提交数**: 37534
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 55 | 500 | 449 | 71 | 74 | 764 |
-| last60d | 2026-10-21 | 95 | 1041 | 900 | 146 | 156 | 1678 |
-| 90d | 2026-09-21 | 100 | 1626 | 1164 | 280 | 261 | 2468 |
-| last180d | 2026-06-23 | 100 | 2956 | 1812 | 755 | 404 | 4140 |
-| 360d | 2025-12-25 | 100 | 5178 | 2386 | 1354 | 524 | 6937 |
-| last720d | 2024-12-30 | 100 | 10360 | 2907 | 3160 | 795 | 11024 |
+| 30d | 2026-11-21 | 54 | 487 | 445 | 70 | 74 | 765 |
+| last60d | 2026-10-22 | 96 | 1009 | 887 | 144 | 152 | 1679 |
+| 90d | 2026-09-22 | 100 | 1608 | 1160 | 274 | 257 | 2469 |
+| last180d | 2026-06-24 | 100 | 2936 | 1816 | 750 | 402 | 4141 |
+| 360d | 2025-12-26 | 100 | 5177 | 2391 | 1352 | 523 | 6938 |
+| last720d | 2024-12-31 | 100 | 10359 | 2909 | 3155 | 795 | 11025 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ next.js 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:52:16Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:25:31Z._
