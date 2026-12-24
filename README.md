@@ -14,15 +14,15 @@ x install next.js
 
 ## Code insight
 
-Total: **1,633,979** lines of code across **30747** files in the top 5 languages.
+Total: **1,647,383** lines of code across **30815** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 679,769 | 75,473 | 80,228 | 7395 |
-| Rust | 338,940 | 17,568 | 35,724 | 1177 |
-| JavaScript | 191,731 | 15,394 | 19,384 | 11834 |
-| Tsx | 186,059 | 10,296 | 19,268 | 8772 |
-| Json | 125,792 | 0 | 26 | 1569 |
+| TypeScript | 689,973 | 75,793 | 80,911 | 7424 |
+| Rust | 340,994 | 17,615 | 35,873 | 1183 |
+| JavaScript | 192,210 | 15,437 | 19,410 | 11851 |
+| Tsx | 186,331 | 10,308 | 19,298 | 8783 |
+| Json | 126,127 | 0 | 26 | 1574 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v16.6.0-canary.31` (2026-12-17)
-- **Last commit**: 2026-12-22
+- **Latest**: `v16.6.0-canary.34` (2026-12-17)
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 144,144 · **Forks**: 32,199 · **Open issues**: 25,948 · **Contributors**: 3,945
+- **Stars**: 144,002 · **Forks**: 32,161 · **Open issues**: 25,952 · **Contributors**: 3,946
 
 ## Totals (cumulative)
 
-- **Releases**: 4010 · **Merged PRs**: 30514 · **Open PRs**: 3183 · **Closed issues**: 24798 · **Open issues**: 1150 · **Commits**: 37582
+- **Releases**: 4013 · **Merged PRs**: 30541 · **Open PRs**: 3196 · **Closed issues**: 24800 · **Open issues**: 1152 · **Commits**: 37611
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 54 | 507 | 465 | 70 | 75 | 850 |
-| last60d | 2026-10-24 | 93 | 1028 | 902 | 139 | 157 | 1764 |
-| 90d | 2026-09-24 | 100 | 1601 | 1171 | 266 | 260 | 2554 |
-| last180d | 2026-06-26 | 100 | 2944 | 1843 | 747 | 406 | 4226 |
-| 360d | 2025-12-28 | 100 | 5217 | 2418 | 1355 | 528 | 7023 |
-| last720d | 2025-01-02 | 100 | 10395 | 2936 | 3158 | 801 | 11073 |
+| 30d | 2026-11-24 | 56 | 514 | 471 | 70 | 75 | 907 |
+| last60d | 2026-10-25 | 95 | 1051 | 921 | 140 | 159 | 1821 |
+| 90d | 2026-09-25 | 100 | 1598 | 1167 | 264 | 260 | 2611 |
+| last180d | 2026-06-27 | 100 | 2962 | 1857 | 748 | 408 | 4283 |
+| 360d | 2025-12-29 | 100 | 5242 | 2431 | 1352 | 529 | 7080 |
+| last720d | 2025-01-03 | 100 | 10412 | 2948 | 3154 | 801 | 11094 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for next.js lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:57:12Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:59:33Z._
