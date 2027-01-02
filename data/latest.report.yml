@@ -2,30 +2,30 @@ about:
   description: "The React Framework"
   license: MIT
   homepage: https://nextjs.org
-  head: 438814e
+  head: 0b56f76
   archived: false
-  latestVersion: "v16.6.0-canary.42"
+  latestVersion: "v16.6.0-canary.43"
   latestRelease: "v16.5.3"
-  latestPrerelease: "v16.6.0-canary.42"
-  collectedAt: 2027-01-01T06:38:51Z
+  latestPrerelease: "v16.6.0-canary.43"
+  collectedAt: 2027-01-02T06:03:17Z
 timeline:
   created: 2016-10-05
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-31
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
   lastRelease: 2026-12-17
-  lastPrerelease: 2026-12-31
+  lastPrerelease: 2027-01-01
 popularity:
-  star: 144234
-  watcher: 1648
-  fork: 32178
-  release: 4021
+  star: 144256
+  watcher: 1649
+  fork: 32185
+  release: 4022
   contributor: 3947
-  pullRequest: 44008
-  issue: 25973
+  pullRequest: 44024
+  issue: 25974
 language:
   JavaScript: 38552320
   TypeScript: 33219569
-  Rust: 15460888
+  Rust: 15464048
   MDX: 661873
   CSS: 600165
   Go: 274884
@@ -44,66 +44,66 @@ language:
   Pug: 49
   C: 32
   Pawn: 26
-totalBytes: 88940557
+totalBytes: 88943717
 recent:
   last30d:
-    since: 2026-12-02
-    release: 47
-    mergedPR: 427
+    since: 2026-12-03
+    release: 44
+    mergedPR: 408
     openPR: 449
-    closedIssue: 63
-    openIssue: 72
-    commit: 828
+    closedIssue: 56
+    openIssue: 70
+    commit: 831
   last60d:
-    since: 2026-11-02
-    release: 94
-    mergedPR: 993
-    openPR: 928
-    closedIssue: 120
-    openIssue: 154
-    commit: 1746
+    since: 2026-11-03
+    release: 93
+    mergedPR: 969
+    openPR: 929
+    closedIssue: 111
+    openIssue: 150
+    commit: 1749
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 100
-    mergedPR: 1525
-    openPR: 1191
-    closedIssue: 236
-    openIssue: 238
-    commit: 2546
+    mergedPR: 1523
+    openPR: 1198
+    closedIssue: 235
+    openIssue: 237
+    commit: 2549
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 2932
-    openPR: 1891
-    closedIssue: 726
+    mergedPR: 2918
+    openPR: 1898
+    closedIssue: 723
     openIssue: 413
-    commit: 4298
+    commit: 4301
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 5266
-    openPR: 2492
-    closedIssue: 1352
-    openIssue: 538
-    commit: 7131
+    mergedPR: 5238
+    openPR: 2497
+    closedIssue: 1342
+    openIssue: 539
+    commit: 7134
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 10338
-    openPR: 3010
-    closedIssue: 3112
-    openIssue: 805
-    commit: 11030
+    mergedPR: 10335
+    openPR: 3017
+    closedIssue: 3111
+    openIssue: 806
+    commit: 11020
 total:
-  release: 4021
-  mergedPR: 30606
-  openPR: 3269
+  release: 4022
+  mergedPR: 30607
+  openPR: 3279
   closedIssue: 24813
-  openIssue: 1160
-  commit: 37684
+  openIssue: 1161
+  commit: 37686
 ---
 path: /home/runner/.x-repo/github.com/vercel/next.js
-collectedAt: 2027-01-01T06:42:20Z
+collectedAt: 2027-01-02T06:06:52Z
 loc:
   TypeScript:
     code: 698627
@@ -111,9 +111,9 @@ loc:
     blanks: 81645
     files: 7452
   Rust:
-    code: 341719
-    comments: 17660
-    blanks: 35904
+    code: 341791
+    comments: 17663
+    blanks: 35913
     files: 1183
   JavaScript:
     code: 193761
@@ -161,9 +161,9 @@ loc:
     blanks: 386
     files: 295
   Toml:
-    code: 2765
-    comments: 179
-    blanks: 428
+    code: 2818
+    comments: 184
+    blanks: 454
     files: 78
   Sh:
     code: 2679
@@ -271,9 +271,9 @@ loc:
     blanks: 320
     files: 329
 total:
-  code: 1665635
-  comments: 193633
-  blanks: 185921
+  code: 1665760
+  comments: 193644
+  blanks: 185956
   files: 33649
 ---
 date: "2026-12-14"
